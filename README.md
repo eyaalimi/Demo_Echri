@@ -2,7 +2,7 @@
 
 **Réalisé par Alimi Eya — Procurement / IT**
 
-Echri est une démonstration interactive d'un pipeline d'approvisionnement (procurement) entièrement piloté par l'IA. La démo rejoue, étape par étape, le cycle complet : de la demande d'achat reçue par email jusqu'à la livraison notée et au suivi budgétaire — le tout réalisé automatiquement, sans saisie manuelle.
+Echri est une démonstration interactive d'un pipeline d'approvisionnement (procurement) entièrement piloté par l'IA. La démo rejoue, étape par étape, le cycle complet : de la demande d'achat reçue par email jusqu'à la livraison notée et au suivi budgétaire — le tout réalisé automatiquement.
 
 ## Aperçu de la démo
 
@@ -40,7 +40,7 @@ npm --version
 Placez-vous dans le dossier du projet :
 
 ```bash
-cd procure-pilot-demo
+cd Demo_Echri
 ```
 
 ### 2. Installer les dépendances (une seule fois)
@@ -86,4 +86,4 @@ Ouvrez cette adresse dans votre navigateur (Chrome, Edge ou Firefox). Cliquez su
 
 ---
 
-*Projet réalisé par **Alimi Eya** — département Procurement / IT.*
+*Projet réalisé par **Alimi Eya***
