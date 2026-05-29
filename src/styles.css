@@ -1,0 +1,104 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-header: var(--header);
+  --color-header-foreground: var(--header-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-teal: var(--teal);
+  --color-teal-foreground: var(--teal-foreground);
+  --color-danger: var(--danger);
+  --color-danger-foreground: var(--danger-foreground);
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+:root {
+  --radius: 0.75rem;
+  --background: oklch(0.985 0.005 220);
+  --foreground: oklch(0.18 0.04 230);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.04 230);
+  --primary: oklch(0.32 0.06 220);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.95 0.01 220);
+  --secondary-foreground: oklch(0.25 0.04 230);
+  --muted: oklch(0.95 0.01 220);
+  --muted-foreground: oklch(0.5 0.02 230);
+  --accent: oklch(0.95 0.01 220);
+  --accent-foreground: oklch(0.25 0.04 230);
+  --border: oklch(0.9 0.01 220);
+  --input: oklch(0.9 0.01 220);
+  --ring: oklch(0.55 0.1 200);
+  /* Brand */
+  --header: oklch(0.32 0.06 220);          /* #0D3B4F deep teal */
+  --header-foreground: oklch(1 0 0);
+  --success: oklch(0.62 0.14 155);          /* #1D9E75 green */
+  --success-foreground: oklch(1 0 0);
+  --warning: oklch(0.78 0.16 75);           /* amber */
+  --warning-foreground: oklch(0.2 0.04 70);
+  --teal: oklch(0.65 0.11 195);
+  --teal-foreground: oklch(1 0 0);
+  --danger: oklch(0.6 0.22 25);
+  --danger-foreground: oklch(1 0 0);
+}
+
+.dark {
+  --background: oklch(0.15 0.02 230);
+  --foreground: oklch(0.98 0 0);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slide-in-right {
+  from { opacity: 0; transform: translateX(20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.4); }
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.animate-fade-up { animation: fade-in-up 0.4s ease-out both; }
+.animate-slide-right { animation: slide-in-right 0.4s ease-out both; }
+.live-dot { animation: pulse-dot 1.4s ease-in-out infinite; }
+.caret::after { content: "▍"; animation: blink 1s steps(1) infinite; color: var(--color-success); margin-left: 2px; }
