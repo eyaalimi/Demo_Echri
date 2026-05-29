@@ -1,6 +1,6 @@
 # Echri — Démo Procurement IA
 
-**Réalisé par Alimi Eya — Procurement / IT**
+****
 
 Echri est une démonstration interactive d'un pipeline d'approvisionnement (procurement) entièrement piloté par l'IA. La démo rejoue, étape par étape, le cycle complet : de la demande d'achat reçue par email jusqu'à la livraison notée et au suivi budgétaire — le tout réalisé automatiquement.
 
